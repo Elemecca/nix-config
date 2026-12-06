@@ -4,6 +4,7 @@
     devenv
     jetbrains.phpstorm
     jetbrains.rust-rover
+    rustup
     vagrant
   ];
 
