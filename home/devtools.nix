@@ -1,6 +1,7 @@
 { config, pkgs, lib, ... }:
 {
   home.packages = with pkgs; [
+    clang
     devenv
     jetbrains.phpstorm
     jetbrains.rust-rover
